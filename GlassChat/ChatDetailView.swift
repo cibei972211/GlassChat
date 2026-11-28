@@ -57,7 +57,7 @@ struct ChatDetailView: View {
             isPresented: $showExport,
             document: exportData.map { JSONFileDocument(data: $0) },
             contentType: .json,
-            defaultFileName: "\(conv?.name ?? "会话").json"
+            defaultFilename: "\(conv?.name ?? "会话").json"
         ) { _ in
             exportData = nil
         }

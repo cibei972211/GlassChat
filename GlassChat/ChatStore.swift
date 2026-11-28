@@ -1,4 +1,5 @@
 import Foundation
+import Combine
 
 /// 全局状态中枢：会话 / 记忆 / 日记 / 设置，全部本地加密持久化
 @MainActor

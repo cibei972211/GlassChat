@@ -74,7 +74,7 @@ struct MemoryManagerView: View {
             isPresented: $showExport,
             document: exportData.map { JSONFileDocument(data: $0) },
             contentType: .json,
-            defaultFileName: "glasschat-memories.json"
+            defaultFilename: "glasschat-memories.json"
         ) { _ in exportData = nil }
     }
 }
@@ -168,7 +168,7 @@ struct DiaryLibraryView: View {
             isPresented: $showExport,
             document: exportData.map { JSONFileDocument(data: $0) },
             contentType: .json,
-            defaultFileName: "glasschat-diary.json"
+            defaultFilename: "glasschat-diary.json"
         ) { _ in exportData = nil }
     }
 }

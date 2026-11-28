@@ -124,13 +124,13 @@ struct AdvancedSettingsSection: View {
             isPresented: $showExportAll,
             document: exportAllData.map { JSONFileDocument(data: $0) },
             contentType: .json,
-            defaultFileName: "glasschat-conversations.json"
+            defaultFilename: "glasschat-conversations.json"
         ) { _ in exportAllData = nil }
         .fileExporter(
             isPresented: $showBackup,
             document: backupData.map { JSONFileDocument(data: $0) },
             contentType: .json,
-            defaultFileName: "glasschat-backup.json"
+            defaultFilename: "glasschat-backup.json"
         ) { _ in backupData = nil }
         .fileImporter(isPresented: $showRestore, allowedContentTypes: [.json]) { result in
             if case .success(let url) = result {
